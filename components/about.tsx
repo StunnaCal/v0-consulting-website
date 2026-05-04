@@ -1,8 +1,6 @@
 const stats = [
-  { value: "150+", label: "Projects Delivered" },
-  { value: "12", label: "Years Experience" },
-  { value: "98%", label: "Client Retention" },
-  { value: "40+", label: "Enterprise Clients" },
+  { value: "18+", label: "Years Experience" },
+  { value: "∞", label: "Ideas to Explore" },
 ];
 
 export function About() {
