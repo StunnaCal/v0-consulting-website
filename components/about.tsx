@@ -17,7 +17,7 @@ export function About() {
             </h2>
             <div className="space-y-6 text-muted-foreground leading-relaxed">
               <p>
-                Dataform was founded with a simple mission: to help organizations
+                CBC Advisory was founded with a simple mission: to help organizations
                 navigate the complex landscape of modern data and emerge with
                 clear, actionable strategies that drive real business value.
               </p>

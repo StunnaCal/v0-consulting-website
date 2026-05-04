@@ -4,27 +4,27 @@ import Link from "next/link";
 const services = [
   {
     number: "01",
+    title: "Data Strategy",
+    description:
+      "Develop comprehensive data governance frameworks, quality standards, and organizational data culture. We help you treat data as a strategic asset.",
+  },
+  {
+    number: "02",
     title: "Data Analytics & BI",
     description:
       "Transform raw data into actionable insights. We build dashboards, reporting systems, and analytics platforms that empower data-driven decision making across your organization.",
   },
   {
-    number: "02",
+    number: "03",
     title: "Data Engineering",
     description:
       "Design and implement robust data pipelines, warehouses, and lakes. We architect scalable infrastructure that ensures your data is reliable, accessible, and ready for analysis.",
   },
   {
-    number: "03",
+    number: "04",
     title: "AI & Machine Learning",
     description:
       "Leverage advanced algorithms and models to automate processes, predict outcomes, and discover hidden patterns. From proof of concept to production deployment.",
-  },
-  {
-    number: "04",
-    title: "Data Strategy",
-    description:
-      "Develop comprehensive data governance frameworks, quality standards, and organizational data culture. We help you treat data as a strategic asset.",
   },
 ];
 

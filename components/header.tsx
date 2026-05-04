@@ -20,7 +20,7 @@ export function Header() {
       <nav className="max-w-7xl mx-auto px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 lg:h-20">
           <Link href="/" className="text-xl font-semibold tracking-tight text-foreground">
-            .dataform
+            CBC Advisory
           </Link>
 
           {/* Desktop Navigation */}

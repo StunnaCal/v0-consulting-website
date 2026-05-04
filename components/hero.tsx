@@ -13,7 +13,7 @@ export function Hero() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center">
         <p className="text-sm font-medium tracking-widest text-muted-foreground uppercase mb-6">
-          Data Services Consulting
+          Commercial Data Services
         </p>
 
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium text-foreground leading-tight tracking-tight text-balance">
