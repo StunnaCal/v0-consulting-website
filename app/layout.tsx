@@ -14,8 +14,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Apex Consulting | Strategic Business Advisory',
-  description: 'Transform your business with expert consulting services. We deliver strategic insights and actionable solutions for sustainable growth.',
+  title: 'Dataform | Data Services & Analytics Consulting',
+  description: 'Transform your business with expert data consulting services. We deliver data analytics, business intelligence, data engineering, and AI/ML solutions.',
   generator: 'v0.app',
   icons: {
     icon: [

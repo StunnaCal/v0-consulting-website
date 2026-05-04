@@ -2,8 +2,8 @@ import { Header } from "@/components/header";
 import { Hero } from "@/components/hero";
 import { Services } from "@/components/services";
 import { About } from "@/components/about";
-import { Approach } from "@/components/approach";
-import { Testimonials } from "@/components/testimonials";
+import { Process } from "@/components/process";
+import { Team } from "@/components/team";
 import { Contact } from "@/components/contact";
 import { Footer } from "@/components/footer";
 
@@ -14,8 +14,8 @@ export default function Home() {
       <Hero />
       <Services />
       <About />
-      <Approach />
-      <Testimonials />
+      <Process />
+      <Team />
       <Contact />
       <Footer />
     </main>

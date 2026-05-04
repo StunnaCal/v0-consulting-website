@@ -1,54 +1,53 @@
+const stats = [
+  { value: "150+", label: "Projects Delivered" },
+  { value: "12", label: "Years Experience" },
+  { value: "98%", label: "Client Retention" },
+  { value: "40+", label: "Enterprise Clients" },
+];
+
 export function About() {
   return (
-    <section id="about" className="py-24 lg:py-32 bg-secondary">
+    <section id="about" className="py-24 lg:py-32 bg-background">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
-          {/* Image */}
-          <div className="relative">
-            <div className="aspect-[4/5] rounded-lg overflow-hidden">
-              <img
-                src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop"
-                alt="Team collaboration"
-                className="w-full h-full object-cover"
-              />
-            </div>
-            {/* Floating Stats Card */}
-            <div className="absolute -bottom-8 -right-4 lg:-right-8 bg-card p-6 lg:p-8 rounded-lg shadow-lg border border-border">
-              <p className="text-4xl lg:text-5xl font-serif font-medium text-foreground">15+</p>
-              <p className="mt-2 text-sm text-muted-foreground">Years of Excellence</p>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-center">
+          <div>
+            <p className="text-sm font-medium tracking-widest text-muted-foreground uppercase mb-4">
+              About us
+            </p>
+            <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-foreground leading-tight tracking-tight mb-8 text-balance">
+              Allies in innovation, precision, and efficiency.
+            </h2>
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <p>
+                Dataform was founded with a simple mission: to help organizations
+                navigate the complex landscape of modern data and emerge with
+                clear, actionable strategies that drive real business value.
+              </p>
+              <p>
+                Our team combines deep technical expertise with strategic business
+                acumen. We don&apos;t just build systems—we architect solutions that
+                align with your goals and scale with your ambitions.
+              </p>
+              <p>
+                Whether you&apos;re modernizing legacy infrastructure, implementing
+                AI capabilities, or building a data-first culture, we&apos;re here
+                to guide every step of the transformation.
+              </p>
             </div>
           </div>
 
-          {/* Content */}
-          <div>
-            <p className="text-sm font-medium uppercase tracking-widest text-muted-foreground">
-              About Apex
-            </p>
-            <h2 className="mt-4 font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-foreground leading-tight tracking-tight text-balance">
-              Partnering with leaders to shape the future
-            </h2>
-            <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-              Founded on the belief that exceptional consulting requires deep industry knowledge and genuine partnership, Apex has spent over a decade helping organizations transform challenges into opportunities.
-            </p>
-            <p className="mt-4 text-muted-foreground leading-relaxed">
-              Our team of seasoned consultants brings diverse expertise across industries, combining analytical rigor with creative problem-solving to deliver lasting impact.
-            </p>
-
-            {/* Stats */}
-            <div className="mt-10 grid grid-cols-3 gap-8">
-              <div>
-                <p className="text-3xl lg:text-4xl font-serif font-medium text-foreground">200+</p>
-                <p className="mt-1 text-sm text-muted-foreground">Clients Served</p>
+          <div className="grid grid-cols-2 gap-6">
+            {stats.map((stat) => (
+              <div
+                key={stat.label}
+                className="bg-secondary/50 rounded-lg p-8 text-center"
+              >
+                <p className="text-4xl lg:text-5xl font-serif font-medium text-foreground mb-2">
+                  {stat.value}
+                </p>
+                <p className="text-sm text-muted-foreground">{stat.label}</p>
               </div>
-              <div>
-                <p className="text-3xl lg:text-4xl font-serif font-medium text-foreground">50+</p>
-                <p className="mt-1 text-sm text-muted-foreground">Expert Consultants</p>
-              </div>
-              <div>
-                <p className="text-3xl lg:text-4xl font-serif font-medium text-foreground">95%</p>
-                <p className="mt-1 text-sm text-muted-foreground">Client Retention</p>
-              </div>
-            </div>
+            ))}
           </div>
         </div>
       </div>
