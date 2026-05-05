@@ -13,17 +13,17 @@ export function Hero() {
 
       <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center">
         <p className="text-sm font-medium tracking-widest text-muted-foreground uppercase mb-6">
-          Commercial Data Services
+          Data & AI Consulting
         </p>
 
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium text-foreground leading-tight tracking-tight text-balance">
-          Where deep data expertise meets{" "}
-          <span className="text-muted-foreground">strategic thinking.</span>
+          Data & AI Transformation for{" "}
+          <span className="text-muted-foreground">Enterprise Finance and Platforms</span>
         </h1>
 
         <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
-          We are a collective of data engineers, analysts, and strategists helping organizations
-          unlock the full potential of their data through modern architecture and intelligent solutions.
+          I help organizations turn complex data, analytics, and platform initiatives into
+          clear, executable outcomes that improve decision-making and performance.
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
