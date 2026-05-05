@@ -27,7 +27,7 @@ export function Footer() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-16">
           <div className="col-span-2 md:col-span-1">
             <Link href="/" className="text-xl font-semibold tracking-tight text-foreground">
-              .dataform
+              CBC Advisory
             </Link>
             <p className="mt-4 text-sm text-muted-foreground max-w-xs">
               Transforming businesses through data-driven insights and intelligent solutions.
@@ -85,7 +85,7 @@ export function Footer() {
 
         <div className="mt-16 pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Dataform Consulting. All rights reserved.
+            &copy; {new Date().getFullYear()} CBC Advisory. All rights reserved.
           </p>
           <div className="flex gap-6">
             <Link href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">
