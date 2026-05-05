@@ -17,12 +17,12 @@ export function Hero() {
         </p>
 
         <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-medium text-foreground leading-tight tracking-tight text-balance">
-          Data & AI Transformation for{" "}
-          <span className="text-muted-foreground">Enterprise Finance and Platforms</span>
+          Enterprise Data & AI{" "}
+          <span className="text-muted-foreground">Transformation</span>
         </h1>
 
         <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
-          I help organizations turn complex data, analytics, and platform initiatives into
+          Helping organizations turn complex data, analytics, and platform initiatives into
           clear, executable outcomes that improve decision-making and performance.
         </p>
 
