@@ -38,7 +38,7 @@ export function Contact() {
             <div className="space-y-4 text-sm">
               <div>
                 <p className="text-primary-foreground/60 mb-1">Email</p>
-                <p>hello@dataform.consulting</p>
+                <p>info@cbc-data.com</p>
               </div>
               <div>
                 <p className="text-primary-foreground/60 mb-1">Office</p>
