@@ -85,7 +85,7 @@ export function Footer() {
 
         <div className="mt-16 pt-8 border-t border-border flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} CBC Advisory. All rights reserved.
+            &copy; {new Date().getFullYear()} CBC Data Advisory. All rights reserved.
           </p>
           <div className="flex gap-6">
             <Link href="#" className="text-sm text-muted-foreground hover:text-foreground transition-colors">

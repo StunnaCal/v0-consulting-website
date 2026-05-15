@@ -21,8 +21,7 @@ export function Hero() {
         </h1>
 
         <p className="mt-8 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
-          Supporting organizations turn complex data, analytics, and platform initiatives into
-          clear, executable outcomes that improve decision-making and performance.
+          Turning complex data initiatives into clear, executable outcomes
         </p>
 
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">

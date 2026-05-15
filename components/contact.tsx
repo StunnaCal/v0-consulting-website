@@ -41,8 +41,8 @@ export function Contact() {
                 <p>info@cbc-data.com</p>
               </div>
               <div>
-                <p className="text-primary-foreground/60 mb-1">Office</p>
-                <p>San Francisco, CA</p>
+                <p className="text-primary-foreground/60 mb-1">Location</p>
+                <p>Based in NYC Metro Area</p>
               </div>
             </div>
           </div>

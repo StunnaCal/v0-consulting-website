@@ -7,7 +7,7 @@ const steps = [
   },
   {
     step: "02",
-    title: "Strategy",
+    title: "Roadmaps",
     description:
       "Our team develops a comprehensive roadmap that outlines the architecture, tools, timelines, and resources needed to achieve your data goals.",
   },
@@ -19,7 +19,7 @@ const steps = [
   },
   {
     step: "04",
-    title: "Enablement",
+    title: "Sustainability",
     description:
       "We ensure your team is equipped to maintain and evolve the solutions through documentation, training, and ongoing advisory support.",
   },
